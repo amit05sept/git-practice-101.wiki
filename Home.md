@@ -18,15 +18,12 @@ Let's look into both one by one.
 
 
 1. This has multiple cases 
-   when you just have created a completely new github repository. 
-
+    * when you just have created a completely new github repository. 
     * When there are things present already and now you want to continue in that same repository.
     * When the repository is newly created and is empty.
 
 let's look at the first one 
 
-
-the most common error you might get will be 
 #### ERROR: `failed to push some refs to 'URL_OF_THE_REPOSITORY'`
 
 
