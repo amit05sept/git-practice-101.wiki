@@ -45,3 +45,14 @@ let's look at the first one
 
   now if you add any new change and want to make it visible online then, this command will help.
 
+
+#### ERROR: fatal: The current branch main has no upstream branch.
+##### Description: when I was trying to push into origin this showed up
+
+#### solution: To push the current branch and set the remote as upstream, use : `git push --set-upstream origin main`
+
+
+
+
+
+
